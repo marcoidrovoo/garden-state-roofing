@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Garden State Roofing</title>
+    <meta name="description" content="Request a free roof inspection or storm damage help in North + Central NJ." />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container navbar">
+        <a class="brand" href="index.html">
+          <div class="brand-mark">GS</div>
+          <div class="brand-text">
+            <h1>Garden State Roofing</h1>
+            <span>Protect Your Home. Built to Last.</span>
+          </div>
+        </a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="financing.html">Financing</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-cta">
+          <span class="phone-pill">Call/Text 24/7: (908) 555-0183</span>
+          <a class="btn primary" href="contact.html">Get a Free Roof Inspection</a>
+        </div>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="section hero">
+        <div class="container hero-grid">
+          <div class="hero-copy fade-in">
+            <h2>Request a fast, no-pressure inspection.</h2>
+            <p>
+              Tell us what you need and we'll respond quickly with a plan. Emergency tarping
+              available for storm damage.
+            </p>
+            <div class="hero-ctas">
+              <a class="btn primary" href="tel:9085550183">Call/Text 24/7: (908) 555-0183</a>
+              <a class="btn secondary" href="mailto:hello@gardenstateroofing.com">Email Us</a>
+            </div>
+          </div>
+          <div class="hero-card fade-in">
+            <h3>Contact Details</h3>
+            <p><strong>Phone/Text:</strong> (908) 555-0183</p>
+            <p><strong>Hours:</strong> Mon-Sat 7am - 7pm</p>
+            <p><strong>Emergency tarping available</strong></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="financing">
+        <div class="container">
+          <div class="section-head">
+            <h2>Send a Request</h2>
+            <p>We'll text you within 1 business hour to confirm details.</p>
+          </div>
+          <div class="form-card">
+            <form data-validate>
+              <div class="form-grid two-col">
+                <div class="field">
+                  <label for="name">Name</label>
+                  <input id="name" type="text" data-required placeholder="Your name" />
+                  <div class="form-error">Name is required.</div>
+                </div>
+                <div class="field">
+                  <label for="phone">Phone</label>
+                  <input id="phone" type="tel" data-required placeholder="(908) 555-0183" />
+                  <div class="form-error">Phone is required.</div>
+                </div>
+                <div class="field">
+                  <label for="email">Email</label>
+                  <input id="email" type="email" data-required data-email placeholder="you@email.com" />
+                  <div class="form-error">Enter a valid email.</div>
+                </div>
+                <div class="field">
+                  <label for="town">Town / ZIP</label>
+                  <input id="town" type="text" data-required placeholder="Somerville, 08876" />
+                  <div class="form-error">Town or ZIP is required.</div>
+                </div>
+                <div class="field">
+                  <label for="service">Service Needed</label>
+                  <select id="service" data-required>
+                    <option value="">Select service</option>
+                    <option>Roof Inspection</option>
+                    <option>Roof Replacement</option>
+                    <option>Roof Repair</option>
+                    <option>Storm Damage</option>
+                    <option>Gutters</option>
+                    <option>Skylight Repair</option>
+                  </select>
+                  <div class="form-error">Please select a service.</div>
+                </div>
+                <div class="field">
+                  <label for="roof-type">Roof Type</label>
+                  <select id="roof-type" data-required>
+                    <option value="">Select roof type</option>
+                    <option>Asphalt Shingle</option>
+                    <option>Flat / Low Slope</option>
+                    <option>Metal</option>
+                    <option>Not Sure</option>
+                  </select>
+                  <div class="form-error">Please select a roof type.</div>
+                </div>
+                <div class="field">
+                  <label for="timeline">Preferred Timeline</label>
+                  <select id="timeline" data-required>
+                    <option value="">Select timeline</option>
+                    <option>ASAP</option>
+                    <option>1-2 weeks</option>
+                    <option>This month</option>
+                  </select>
+                  <div class="form-error">Please select a timeline.</div>
+                </div>
+                <div class="field">
+                  <label for="storm">Storm Damage?</label>
+                  <select id="storm" data-required>
+                    <option value="">Select one</option>
+                    <option>Yes</option>
+                    <option>No</option>
+                  </select>
+                  <div class="form-error">Please select an option.</div>
+                </div>
+              </div>
+              <div class="field" style="margin-top: 16px;">
+                <label for="message">Message</label>
+                <textarea id="message" placeholder="Tell us about your roof or concerns..."></textarea>
+              </div>
+              <button class="btn primary" type="submit" style="margin-top: 18px;">Submit Request</button>
+              <div class="form-success">
+                Request received. We'll text you within 1 business hour to confirm details.
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <h3>Garden State Roofing</h3>
+          <p>Protect Your Home. Built to Last.</p>
+        </div>
+        <div>
+          <strong>Hours</strong>
+          <p>Mon-Sat: 7am - 7pm<br />Emergency: 24/7</p>
+        </div>
+        <div>
+          <strong>Contact</strong>
+          <p>Call/Text: (908) 555-0183<br />Email: hello@gardenstateroofing.com</p>
+        </div>
+        <div>
+          <strong>Service Area</strong>
+          <p>North + Central NJ</p>
+        </div>
+      </div>
+      <div class="container footer-note">
+        <small>Concept demo site created for portfolio purposes.</small>
+      </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Back to top">Top</button>
+    <script src="js/main.js"></script>
+  </body>
+</html>
